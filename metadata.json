@@ -1,0 +1,6 @@
+{
+  "name": "المعلم ميديا | ALMOALEM MEDIA",
+  "description": "منصة عربية متخصصة في التصميم الجرافيكي والذكاء الاصطناعي والتسويق الرقمي والمونتاج والبرمجة والأتمتة والمنتجات الرقمية والدورات التعليمية والخدمات الإعلانية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
